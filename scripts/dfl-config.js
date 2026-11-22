@@ -9,7 +9,7 @@
 
   DFL.staticMode = true;
   DFL.capsulesJson = '/data/capsules-published.json';
-  DFL.capsulesJsonVersion = '20261115a';
+  DFL.capsulesJsonVersion = '20261122a';
 
   /** @type {'brevo'|'mailto'|'none'} */
   DFL.emailListProvider = 'brevo';
